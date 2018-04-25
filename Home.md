@@ -1,1 +1,2 @@
-Welcome to the recognize wiki!
+1. [Config AWS Credentials for Amazon Rekognition](https://github.com/karolgle/recognize/wiki/Config-AWS-Credentials-for--Amazon-Rekognition)
+2. [Google Cloud Vision API Config](https://github.com/karolgle/recognize/wiki/Google-Cloud-Vision-API-Config)
